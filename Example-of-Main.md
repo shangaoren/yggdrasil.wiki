@@ -1,7 +1,7 @@
+
+
+
 ```
-#!c++
-
-
 #include "bsp/discovery/l475IotA/l475IotASystem.hpp" //Get bsp function (initialisation function)
 #include "yggdrasil/kernel/Processor.hpp" //Get processor defiinitions
 #include "yggdrasil/kernel/Api.hpp"  //Get Kernel Api functions
@@ -34,7 +34,3 @@ int main()
 	if(!Api::startKernel(System::instance(),0,1))
 		__BKPT(0);
 }
-
-
-
-```
