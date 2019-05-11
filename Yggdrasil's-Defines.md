@@ -21,13 +21,21 @@ This will have the effet to define the size of Vector table and the alignement o
 
 You can find all defines available in yggdrasdil/kernel/processor 
 
-# Debug #
+# NDEBUG #
 
-To be able to debug your application easily, you have to define the symbol **DEBUG** , this will enable debug features.  
+To be able to debug your application easily, you have to define the symbol **NDEBUG** , this will enable debug features.  
 
 **Consequences**  
 
-This have the effect to do NOP operations in idle task instead of being in WFI (wait for interrupt) state and so will consume more energy
+This have the effect to do NOP operations in idle task instead of being in WFI (wait for interrupt) state and so will consume more energy.
+
+# KDEBUG #
+
+To be able to debug kernel you have to define the symbol **KDEBUG**, this will enable debug features of the kernel.
+
+** Consequences **
+
+Some assertion are activated inside kernel's code for mostly for tasks lists check
 
 # System View #
 
