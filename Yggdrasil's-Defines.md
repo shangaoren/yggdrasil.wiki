@@ -33,7 +33,7 @@ This have the effect to do NOP operations in idle task instead of being in WFI (
 
 To be able to debug kernel you have to define the symbol **KDEBUG**, this will enable debug features of the kernel.
 
-** Consequences **
+**Consequences**
 
 Some assertion are activated inside kernel's code for mostly for tasks lists check
 
